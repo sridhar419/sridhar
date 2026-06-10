@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Popup Demo</title>
+</head>
+<body>
+
+<h1>Demo Page</h1>
+<p>A popup will appear when the page loads.</p>
+
+<script>
+    window.onload = function() {
+        alert("⚠️ YOU ARE HACKED ⚠️");
+    };
+</script>
+
+</body>
+</html>

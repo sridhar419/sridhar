@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Redirecting...</title>
+
+    <!-- Redirect to Instagram after 1 second -->
+    <meta http-equiv="refresh" content="1; url=https://www.instagram.com">
+</head>
+<body>
+    <h1>Redirecting to Instagram...</h1>
+    <p>If you are not redirected automatically, click the link below:</p>
+    <a href="https://www.instagram.com">Go to Instagram</a>
+</body>
+</html>
